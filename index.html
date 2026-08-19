@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tic tac toe</title>
+     <h1>TIC-TAC-TOE🎲</h1>
+    <style>
+        .row{
+            display:flex;
+            
+        }
+        .colomn{
+            width: 65px;
+            height:65px;
+            border: 1px solid black;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-size:30px;
+            cursor:pointer;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="grid">
+            <div class="row">
+                <div onclick="handleClick(this)" id="0" class="colomn"></div>
+                <div onclick="handleClick(this)" id="1" class="colomn"></div>
+                <div onclick="handleClick(this)" id="2" class="colomn"></div>
+            </div>
+            <div class="row">
+                <div onclick="handleClick(this)" id="3" class="colomn"></div>
+                <div onclick="handleClick(this)" id="4" class="colomn"></div>
+                <div onclick="handleClick(this)" id="5" class="colomn"></div>
+            </div>
+            <div class="row">
+                <div onclick="handleClick(this)" id="6" class="colomn"></div>
+                <div onclick="handleClick(this)" id="7" class="colomn"></div>
+                <div onclick="handleClick(this)" id="8" class="colomn"></div>
+            </div>
+        </div>
+        
+    </div>
+    <script src="script.js"></script>
+   
+    <link rel="stylesheet" href="style.css">
+</body>
+</html>
